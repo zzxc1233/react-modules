@@ -27,7 +27,7 @@ export function MainContent() {
           to collaborate with you to tackle your most complex challenges and
           drive your success.
         </p>
-        <Button />
+        <Button buttonText="Add to Cart" buttonStyle="add-to-cart-button" />
       </div>
     </main>
   );
